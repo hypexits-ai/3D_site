@@ -175,6 +175,18 @@ window.VIDEOS = [
    Новую картинку положите в папку references и добавьте строку сюда.
    --------------------------------------------------------------------- */
 window.REFERENCES = [
+  { file: "gamepad", group: "младшая", caption: "Геймпад" },
+  { file: "headphones", group: "младшая", caption: "Наушники" },
+  { file: "shop", group: "младшая", caption: "Магазин с витриной" },
+  { file: "record-player", group: "младшая", caption: "Проигрыватель пластинок" },
+  { file: "microwave", group: "младшая", caption: "Микроволновая печь" },
+  { file: "retro-computer", group: "младшая", caption: "Ретрокомпьютер" },
+  { file: "mini-keyboard", group: "младшая", caption: "Мини-клавиатура" },
+  { file: "vinyl-turntable", group: "старшая", caption: "Виниловый проигрыватель" },
+  { file: "mini-keyboard", group: "старшая", caption: "Мини-клавиатура" },
+  { file: "wooden-barrel", group: "старшая", caption: "Деревянная бочка" },
+  { file: "shop", group: "старшая", caption: "Магазин с витриной" },
+  { file: "timber-windmill", group: "старшая", caption: "Фахверковая ветряная мельница" },
   { file: "windmill",       group: "обе",     caption: "Мельница" },
   { file: "lamp-shade",     group: "обе",     caption: "Лампа с абажуром" },
   { file: "dresser",        group: "обе",     caption: "Комод с выдвижными ящиками" },
