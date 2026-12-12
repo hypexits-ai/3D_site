@@ -230,4 +230,8 @@ window.REFERENCES = [
   { file: "radar",          group: "младшая", caption: "Спутниковая тарелка" },
   { file: "remote",         group: "младшая", caption: "Пульт от телевизора" },
   { file: "satellite",      group: "младшая", caption: "Спутник с солнечными панелями" },
+  { file: "bomb", group: "обе", caption: "Бомба", section: "реалистичный сеттинг" },
+  { file: "hex-bolt", group: "старшая", caption: "Болт", section: "реалистичный сеттинг" },
+  { file: "hex-nut", group: "старшая", caption: "Гайка", section: "реалистичный сеттинг" },
+  { file: "bullet", group: "обе", caption: "Пуля", section: "реалистичный сеттинг" },
 ];
