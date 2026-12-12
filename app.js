@@ -408,14 +408,14 @@
     if (!list.length) { panel.innerHTML = '<p class="empty px">Референсов пока нет.</p>'; return; }
     var sections = new Map();
     list.forEach(function (r) {
-      var section = r.section || "";
+      var section = r.section || "моушен, простые модели";
       if (!sections.has(section)) sections.set(section, []);
       sections.get(section).push(r);
     });
     lbItems = [];
     var html = "";
     sections.forEach(function (items, title) {
-      html += '<section class="section">' + (title ? '<h2 class="sec-title">' + esc(title) + '</h2>' : '') +
+      html += '<section class="section"><h2 class="sec-title">' + esc(title) + '</h2>' +
         '<div class="grid refs">' + items.map(function (r) {
           var i = lbItems.length;
           lbItems.push(r);
